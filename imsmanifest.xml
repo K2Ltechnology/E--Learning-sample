@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="LES_FONDAMENTAUX_DU_DROIT_DE_LA_CONCURRENCE_M2_SCORM_V8" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">LES_FONDAMENTAUX_DU_DROIT_DE_LA_CONCURRENCE_M2_SCORM_V8</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="LES_FONDAMENTAUX_DU_DROIT_DE_LA_CONCURRENCE_M2_SCORM_V8_ORG">
+    <organization identifier="LES_FONDAMENTAUX_DU_DROIT_DE_LA_CONCURRENCE_M2_SCORM_V8_ORG">
+      <title>LES_FONDAMENTAUX_DU_DROIT_DE_LA_CONCURRENCE_M2_SCORM_V8</title>
+      <item identifier="LES_FONDAMENTAUX_DU_DROIT_DE_LA_CONCURRENCE_M2_SCORM_V7_SCO" isvisible="true" identifierref="_LES_FONDAMENTAUX_DU_DROIT_DE_LA_CONCURRENCE_M2_SCORM_V8_RES">
+        <title>LES_FONDAMENTAUX_DU_DROIT_DE_LA_CONCURRENCE_M2_SCORM_V8</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="_LES_FONDAMENTAUX_DU_DROIT_DE_LA_CONCURRENCE_M2_SCORM_V8_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/6pypmdJQozG.png" />
+      <file href="mobile/6XkUvGQDldW.png" />
+      <file href="mobile/5cmMB8b6rfM.png" />
+      <file href="mobile/6Cr0Jos0eVi_Y.png" />
+      <file href="mobile/6j0xj6KIbLA.png" />
+      <file href="mobile/5e3mQApP5wj.png" />
+      <file href="mobile/6hTARPqgPY3.png" />
+      <file href="mobile/6GxS1kE6OKV.png" />
+      <file href="mobile/5xL5PBwvubX.png" />
+      <file href="mobile/6XFPI9qL1Wz.png" />
+      <file href="mobile/5iYdrZeDSOS.png" />
+      <file href="mobile/6kzGDx0uEPJ.png" />
+      <file href="mobile/5bFEeWLTNgM.png" />
+      <file href="mobile/5lbUwQQJyDa.png" />
+      <file href="mobile/5aLsTyZwFGd.png" />
+      <file href="mobile/67J6Gu1DlUR.png" />
+      <file href="mobile/6nrzqqmJx4P.png" />
+      <file href="story_content/video_6V9PS9kENw8_22_48_1920x1080.mp4" />
+      <file href="mobile/poster_6TD3fYJW3vl_video_6V9PS9kENw8_22_48_1920x1080.jpg" />
+      <file href="story_content/video_5lYASYshMQZ_22_48_1920x940.mp4" />
+      <file href="mobile/poster_5yTNi1nBcvb_video_5lYASYshMQZ_22_48_1920x940.jpg" />
+      <file href="mobile/6kEXgAdIqJO.png" />
+      <file href="mobile/6XAKThv0qHt.png" />
+      <file href="mobile/6mPSi94cVKn.png" />
+      <file href="mobile/6coSmHduizu.png" />
+      <file href="mobile/6g2slu4HX6L.png" />
+      <file href="story_content/video_6aAYVm6lky5_22_48_1920x940.mp4" />
+      <file href="mobile/poster_5WJe0uH9OLF_video_6aAYVm6lky5_22_48_1920x940.jpg" />
+      <file href="mobile/69BmzTJcTjj.png" />
+      <file href="story_content/video_60A5fvTHF52_22_48_1920x940.mp4" />
+      <file href="mobile/poster_5r7ALiu9rqd_video_60A5fvTHF52_22_48_1920x940.jpg" />
+      <file href="mobile/6HAFRkUZVhU.png" />
+      <file href="mobile/6Z60rkkFuNP.png" />
+      <file href="mobile/6IFpTRbigAD.png" />
+      <file href="mobile/6ms3XIptypJ.png" />
+      <file href="mobile/6NT22QY9731.png" />
+      <file href="mobile/6eQMpQDD86A.png" />
+      <file href="mobile/6m0DmB4zjbk.png" />
+      <file href="mobile/6LBBpuk1Hke.png" />
+      <file href="mobile/5mMFIhuyYV3_XY.png" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5e2rykQqbGb.js" />
+      <file href="html5/data/js/5Xu4BIgFN0n.js" />
+      <file href="html5/data/js/66Q5fbc84vq.js" />
+      <file href="html5/data/js/6Fr9iHA96Ha.js" />
+      <file href="html5/data/js/6VbY9FzvfXP.js" />
+      <file href="html5/data/js/6Y5FDyjbhX3.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
